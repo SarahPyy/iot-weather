@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IoT Weather Monitoring</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>IoT Weather Monitoring</h1>
+    <p>Station de mesure — Alger</p>
+  </header>
+
+  <main>
+    <section class="card" id="current-section">
+      <h2>Mesure actuelle</h2>
+      <div class="values">
+        <div><span id="temp">--</span><small>°C</small><p>Température</p></div>
+        <div><span id="hum">--</span><small>%</small><p>Humidité</p></div>
+      </div>
+      <p id="current-time" class="muted">Aucune donnée</p>
+      <button id="fetch-btn">Fetch Now</button>
+      <p id="status" class="muted"></p>
+    </section>
+
+    <section class="card">
+      <h2>Dernières 24 heures</h2>
+      <table>
+        <thead><tr><th>Date / Heure</th><th>Température (°C)</th><th>Humidité (%)</th></tr></thead>
+        <tbody id="last24-body"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Toutes les mesures stockées</h2>
+      <table>
+        <thead><tr><th>Date / Heure</th><th>Température (°C)</th><th>Humidité (%)</th><th></th></tr></thead>
+        <tbody id="all-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
